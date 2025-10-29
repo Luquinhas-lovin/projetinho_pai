@@ -1,0 +1,85 @@
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Formulário de Inscrição</title>
+<style>
+    body {
+        font-family: Georgia, serif;
+        background-color: #f0f0f0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    form {
+        background-color: gray;
+        padding: 25px 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        width: 300px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+
+    button {
+        padding: 12px 15px;
+        border-radius: 8px;
+        border: none;
+        background-color: #5b9bd5;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        font-family: 'Times New Roman', serif;
+        transition: all 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #4178c0;
+        transform: scale(1.05);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    button:active {
+        transform: scale(0.98);
+    }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: black;
+        }
+</style>
+</head>
+<body>
+    <form>
+        <h2>Inscrição de Atividades</h2>
+
+        <input type="text" name="nome" placeholder="Nome" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="number" name="idade" placeholder="Idade" min="1" max="120" required>
+        <input type="text" name="curso" placeholder="Curso" required>
+        <input type="text" name="turma" placeholder="Turma" required>
+        <input type="text" name="sala" placeholder="Sala" required>
+
+        <select name="atividade" required>
+            <option value="" disabled selected>Selecione a atividade</option>
+            <option value="rpg">RPG</option>
+            <option value="basquete">Treino de Basquete</option>
+            <option value="volei">Treino de Vôlei</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

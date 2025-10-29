@@ -1,0 +1,81 @@
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Formulário de Identificação - ETEC Poá</title>
+<style>
+  body {
+    font-family: 'Times New Roman', serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  form {
+    background-color: gray;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 350px;
+  }
+
+  input {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    font-family: 'Times New Roman', serif;
+  }
+
+  input:focus {
+    border-color: #5b9bd5;
+    box-shadow: 0 0 5px rgba(91,155,213,0.5);
+  }
+
+  button {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #5b9bd5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: 'Times New Roman', serif;
+    transition: all 0.3s ease;
+  }
+
+  button:hover {
+    background-color: #4178c0;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  }
+
+  button:active {
+    transform: scale(0.98);
+  }
+
+  h2 {
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<form>
+    <h2>Identificação</h2>
+
+  <input type="text" placeholder="Nome completo" required>
+  <input type="email" placeholder="Email" required>
+  <input type="number" placeholder="Idade" min="0" required>
+  <input type="text" placeholder="Curso" required>
+  <input type="text" placeholder="Turma" required>
+  <input type="text" placeholder="Sala" required>
+  <button type="submit">Enviar</button>
+</form>
+
+</body>
+</html>
